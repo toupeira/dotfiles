@@ -47,3 +47,12 @@ menuitem.badge-new::after {
 .urlbarView-url {
   color: #aaa !important;
 }
+
+/* Reduce border radius */
+:root {
+  --border-radius-xsmall: 2px !important;
+  --border-radius-small: 4px !important;
+  --border-radius-medium: 8px !important;
+  --border-radius-large: 8px !important;
+  --border-radius-xlarge: 8px !important;
+}
