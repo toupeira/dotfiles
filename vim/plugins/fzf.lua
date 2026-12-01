@@ -82,7 +82,6 @@ return {
       keymap = { -- {{{
         builtin = {
           true, -- inherit defaults
-          ['<C-_>'] = 'toggle-preview',
           ['<M-e>'] = 'preview-down',
           ['<M-y>'] = 'preview-up',
           ['<M-f>'] = 'preview-half-page-down',
