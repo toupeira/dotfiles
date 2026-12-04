@@ -900,6 +900,7 @@ function run {
       has mise      && update-packages mise
       has gem       && update-packages gem
       has mix       && update-packages hex
+      has pi        && update-packages pi
       has mise      && update-packages completions
       ;;
 
@@ -935,6 +936,10 @@ function run {
         && system mise upgrade --bump --interactive "${args[@]}" \
         && system mise prune \
         && git add config/mise
+      ;;
+    update-pi)
+      status "Updating Pi extensions..."
+      system pi update --extensions
       ;;
     update-gem)
       status "Updating RubyGems..."

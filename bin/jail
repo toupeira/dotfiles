@@ -18,11 +18,13 @@ args=(
   --ro-bind /usr /usr
   --symlink /usr/lib64 /lib64
 
+  --ro-bind /etc/fonts /etc/fonts
   --ro-bind /etc/localtime /etc/localtime
 
   --ro-bind /slack/dotfiles /slack/dotfiles
   --ro-bind ~/.config/mise ~/.config/mise
   --ro-bind ~/.local/share/mise ~/.local/share/mise
+  --ro-bind ~/.local/state/mise ~/.local/state/mise
 
   --dev-bind /dev/null /dev/null
   --dev-bind /dev/urandom /dev/urandom

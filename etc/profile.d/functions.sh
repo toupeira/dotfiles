@@ -330,5 +330,6 @@ function pi.jail {
     --setenv OPENROUTER_API_KEY "$OPENROUTER_API_KEY" \
     --setenv GEMINI_API_KEY "$GEMINI_API_KEY" \
     --bind ~/.pi ~/.pi \
+    --bind /slack/dotfiles/pi /slack/dotfiles/pi \
     pi --no-extensions "$@"
 }
