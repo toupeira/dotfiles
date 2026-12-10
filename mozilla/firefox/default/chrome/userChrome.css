@@ -5,6 +5,7 @@ menuitem#context_bookmarkSelectedTabs,
 menuitem#context_duplicateTab,
 menuitem#context_duplicateTabs,
 menuitem#context_closeDuplicateTabs,
+menuseparator#context_openAndOrganizeSeparator,
 menu#context_moveTabOptions
 {
   display: none !important;
@@ -31,11 +32,6 @@ menuseparator#context-sep-setbackground
 
 .tab-icon-stack[activemedia-blocked] {
   --tab-icon-margin-inline-end: 5.5px !important;
-}
-
-/* Hide "New" badges */
-menuitem.badge-new::after {
-  display: none !important;
 }
 
 /* Hide indicator dots on pinned tabs */
