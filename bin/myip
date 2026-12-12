@@ -1,2 +1,3 @@
 #!/bin/sh
-curl -s checkip.dyndns.org | sed -r 's/.*Current IP Address: ([0-9\.]+).*/\1/'
+dig -4 +short A    myip.opendns.com @resolver1.opendns.com
+dig -6 +short AAAA myip.opendns.com @resolver1.opendns.com
