@@ -41,7 +41,7 @@ Unattended-Upgrade::Origins-Pattern {
         // migration to the specified archive (e.g. testing becomes the
         // new stable).
         "o=Debian,a=unstable";
-        "o=mise,a=stable";
+        "o=mise repository,a=stable";
 //      "o=Debian,a=stable";
 //      "o=Debian,a=stable-updates";
 //      "o=Debian,a=proposed-updates";

@@ -147,7 +147,6 @@ return {
           { name = 'Files',   key = 'f' },
           { name = 'Grep',    key = 'r' },
           { name = 'History', key = 'h' },
-          not util.is_home and { name = 'Tags', key = 'T' },
         })
       },
 
@@ -337,19 +336,6 @@ return {
     -- mini.cmdline {{{
     require('mini.cmdline').setup({
       autocomplete = { enable = false },
-    })
-    -- }}}
-    -- mini.diff {{{
-    local diff = require('mini.diff')
-
-    -- disable all mappings and default diffing
-    for key, _ in pairs(diff.config.mappings) do
-      diff.config.mappings[key] = ''
-    end
-
-    diff.setup({
-      source = diff.gen_source.none(),
-      options = { wrap_goto = true },
     })
     -- }}}
     -- mini.hipatterns {{{

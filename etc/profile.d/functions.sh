@@ -47,8 +47,10 @@ function login_banner {
     local motd=$( cat /run/motd.dynamic )
   elif [ -f /etc/motd ]; then
     local motd=$( cat /etc/motd )
-  else
+  elif [ -d /etc/update-motd.d ]; then
     local motd=$( run-parts /etc/update-motd.d )
+  else
+    local motd=$( "$DOTFILES/etc/update-motd.d/10-uname" )
   fi
   echo -e "\e[1;37m$motd\e[0m"
   if [ "$( echo "$motd" | wc -l )" != 1 ]; then

@@ -53,7 +53,7 @@ case "$command" in
 esac
 
 if [ ! -p "$CONTROL" ] || ! pgrep -x quodlibet &>/dev/null; then
-  echo "Quod Libet is not running."
+  [ -t 1 ] && echo "Quod Libet is not running."
   exit 1
 elif [ "$command" = "running" ]; then
   exit 0

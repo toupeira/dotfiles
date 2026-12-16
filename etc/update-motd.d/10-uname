@@ -1,2 +1,2 @@
 #!/bin/sh
-echo "$( lsb_release -ds ) $(uname -r )"
+echo "$( lsb_release -ds | tr -d '"' ) $(uname -r )"
