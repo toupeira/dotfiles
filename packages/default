@@ -93,6 +93,7 @@ zip
 zstd
 
 -apt-file
+-bsdmainutils
 -chafa
 -cron
 -debian-faq
