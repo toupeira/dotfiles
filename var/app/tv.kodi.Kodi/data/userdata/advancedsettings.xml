@@ -5,9 +5,9 @@
   </gui>
 
   <video>
-    <!-- <playcountminimumpercent>97</playcountminimumpercent> -->
+    <playcountminimumpercent>95</playcountminimumpercent>
     <ignoresecondsatstart>60</ignoresecondsatstart>
-    <!-- <ignorepercentatend>3</ignorepercentatend> -->
+    <ignorepercentatend>5</ignorepercentatend>
   </video>
 
   <audio>
