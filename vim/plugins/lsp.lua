@@ -43,6 +43,8 @@ return {
   },
 
   config = function()
+    vim.lsp.log.set_level(vim.log.levels.OFF)
+
     for server, settings in pairs(servers) do
       vim.lsp.config(server, settings.opts or {})
 

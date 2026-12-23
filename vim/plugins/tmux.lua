@@ -16,6 +16,7 @@ return {
     opts = {
       move = { at_edge = 'stop' },
       mux = { backend = 'smart-splits-backend-tmux' },
+      log = { file = false },
     },
 
     keys = {
